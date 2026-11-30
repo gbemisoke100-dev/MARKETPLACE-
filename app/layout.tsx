@@ -1,13 +1,1 @@
-import type { Metadata } from "next";
-import "./globals.css";
-
-export const metadata: Metadata = {
-  title: "MARKETPLACE — Find talent. Discover products. Move forward.",
-  description: "One trusted destination to hire exceptional people, discover great products and grow your business.",
-  metadataBase: new URL("https://marketplace.com"),
-  openGraph: { title: "MARKETPLACE", description: "Talent and products, in one place.", type: "website" }
-};
-
-export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="en"><body>{children}</body></html>;
-}
+import type { Metadata } from "next";import "./globals.css";export const metadata:Metadata={title:"SOLACE — The social layer of African commerce.",description:"Discover, follow and shop the people and products shaping African commerce.",metadataBase:new URL("https://solace-commerce.vercel.app")};export default function RootLayout({children}:{children:React.ReactNode}){return <html lang="en"><body>{children}</body></html>}
